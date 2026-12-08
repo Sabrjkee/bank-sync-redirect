@@ -1,9 +1,9 @@
-# Bank synchronization redirect for Odoo 18
+# Bank synchronization redirect for Odoo 20
 
-An independent Odoo 18 Enterprise add-on by Andrei Kuchuk.
+An independent Odoo 20 Enterprise add-on by Andrei Kuchuk.
 
 After a user completes bank consent, Odoo Fin can respond to the connection
-status check with redirect code `300`. In affected Odoo 18 Enterprise releases,
+status check with redirect code `300`. In affected Odoo 20 Enterprise releases,
 `account.online.link.success()` lets the resulting
 `OdooFinRedirectException` escape to the web client as an `RPC_ERROR`.
 
@@ -15,13 +15,15 @@ Enterprise source code.
 
 ## Requirements
 
-- Odoo 18 Enterprise with a valid subscription
+- Odoo 20 Enterprise with a valid subscription
 - The Enterprise `account_online_synchronization` module
 - An Odoo deployment that permits custom add-ons
 
-The add-on was tested with Odoo `18.0+e-20260804`. Other Odoo versions have not
-been validated. It is not applicable to Odoo Community installations without
-the Enterprise bank synchronization module.
+The add-on follows the Odoo 20 Enterprise error path documented in
+[odoo/odoo#290580](https://github.com/odoo/odoo/issues/290580).
+Its Odoo 20 runtime tests have not yet been run. Verify the behavior against
+your exact Odoo 20 release before deploying. It is not applicable to Odoo
+Community installations without the Enterprise bank synchronization module.
 
 ## Install
 
@@ -46,7 +48,7 @@ the redirect before installing or upgrading this add-on.
 ## Tests
 
 The add-on includes Odoo `TransactionCase` tests for redirect code `300`,
-ordinary success, and unrelated errors. Run them on an isolated Odoo 18
+ordinary success, and unrelated errors. Run them on an isolated Odoo 20
 Enterprise test database with `--test-enable --test-tags
 /account_online_synchronization_redirect`.
 
