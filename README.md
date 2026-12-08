@@ -61,4 +61,4 @@ LGPL-3.0-or-later. See [LICENSE](LICENSE).
 | --- | --- |
 | [18.0](https://github.com/Sabrjkee/bank-sync-redirect/tree/18.0) | Installation, upgrade, and three tests passed on `18.0+e-20260804`. |
 | [19.0](https://github.com/Sabrjkee/bank-sync-redirect/tree/19.0) | Installation, upgrade, and three tests passed on `19.0-20261203` with a local Enterprise add-on snapshot. |
-| [20.0](https://github.com/Sabrjkee/bank-sync-redirect/tree/20.0) | Based on the Odoo 20 traceback and source analysis in the upstream issue; runtime tests pending. |
+| [20.0](https://github.com/Sabrjkee/bank-sync-redirect/tree/20.0) | Installation, upgrade, and three tests passed on `20.0-20261203` with Enterprise `20.0+e.20261126`. |
