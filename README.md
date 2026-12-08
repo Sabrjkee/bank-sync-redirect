@@ -1,0 +1,55 @@
+# Bank synchronization redirect for Odoo 18
+
+An independent Odoo 18 Enterprise add-on by Andrei Kuchuk.
+
+After a user completes bank consent, Odoo Fin can respond to the connection
+status check with redirect code `300`. In affected Odoo 18 Enterprise releases,
+`account.online.link.success()` lets the resulting
+`OdooFinRedirectException` escape to the web client as an `RPC_ERROR`.
+
+This add-on inherits `account.online.link`, preserves Odoo's normal `success()`
+behavior, and passes only that redirect exception to Odoo's existing redirect
+handler. The bank connector then opens in the mode requested by Odoo Fin.
+It does not contain institution-specific rules, credentials, or copied Odoo
+Enterprise source code.
+
+## Requirements
+
+- Odoo 18 Enterprise with a valid subscription
+- The Enterprise `account_online_synchronization` module
+- An Odoo deployment that permits custom add-ons
+
+The add-on was tested with Odoo `18.0+e-20260804`. Other Odoo versions have not
+been validated. It is not applicable to Odoo Community installations without
+the Enterprise bank synchronization module.
+
+## Install
+
+Add this repository to the Odoo add-ons path, update the Apps list, then install
+`account_online_synchronization_redirect`. For a managed deployment, install
+only this add-on in the intended database with `-i
+account_online_synchronization_redirect` and restart Odoo according to that
+deployment's release procedure.
+
+No configuration, new model, data migration, or scheduled job is required.
+The add-on does not resolve provider-side consent failures; it handles the
+redirect response when the provider asks Odoo to continue authorization.
+
+## Background
+
+The same upstream failure path is described in
+[odoo/odoo#290580](https://github.com/odoo/odoo/issues/290580).
+This add-on is a temporary workaround for installations that cannot wait for
+an upstream Enterprise fix. Check whether a newer Odoo release already handles
+the redirect before installing or upgrading this add-on.
+
+## Tests
+
+The add-on includes Odoo `TransactionCase` tests for redirect code `300`,
+ordinary success, and unrelated errors. Run them on an isolated Odoo 18
+Enterprise test database with `--test-enable --test-tags
+/account_online_synchronization_redirect`.
+
+## License
+
+LGPL-3.0-or-later. See [LICENSE](LICENSE).
