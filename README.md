@@ -53,3 +53,11 @@ Enterprise test database with `--test-enable --test-tags
 ## License
 
 LGPL-3.0-or-later. See [LICENSE](LICENSE).
+
+## Version branches
+
+| Branch | Verification |
+| --- | --- |
+| [18.0](https://github.com/Sabrjkee/bank-sync-redirect/tree/18.0) | Installation, upgrade, and three tests passed on `18.0+e-20260804`. |
+| [19.0](https://github.com/Sabrjkee/bank-sync-redirect/tree/19.0) | Enterprise source path reviewed; runtime tests pending. |
+| [20.0](https://github.com/Sabrjkee/bank-sync-redirect/tree/20.0) | Based on the Odoo 20 traceback and source analysis in the upstream issue; runtime tests pending. |
