@@ -19,9 +19,10 @@ Enterprise source code.
 - The Enterprise `account_online_synchronization` module
 - An Odoo deployment that permits custom add-ons
 
-The add-on was tested with Odoo `18.0+e-20260804`. Other Odoo versions have not
-been validated. It is not applicable to Odoo Community installations without
-the Enterprise bank synchronization module.
+This branch was tested with Odoo `18.0+e-20260804`. See the version branches
+below for the verification status of other releases. It is not applicable to
+Odoo Community installations without the Enterprise bank synchronization
+module.
 
 ## Install
 
