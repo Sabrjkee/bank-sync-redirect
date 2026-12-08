@@ -19,9 +19,10 @@ Enterprise source code.
 - The Enterprise `account_online_synchronization` module
 - An Odoo deployment that permits custom add-ons
 
-The add-on was checked against a local Odoo 19 Enterprise source snapshot.
-Its Odoo 19 runtime tests have not yet been run. It is not applicable to Odoo
-Community installations without the Enterprise bank synchronization module.
+The add-on passed installation, upgrade, and three tests on Odoo
+`19.0-20261203` with a local Odoo 19 Enterprise add-on snapshot. It is not
+applicable to Odoo Community installations without the Enterprise bank
+synchronization module.
 
 ## Install
 
@@ -59,5 +60,5 @@ LGPL-3.0-or-later. See [LICENSE](LICENSE).
 | Branch | Verification |
 | --- | --- |
 | [18.0](https://github.com/Sabrjkee/bank-sync-redirect/tree/18.0) | Installation, upgrade, and three tests passed on `18.0+e-20260804`. |
-| [19.0](https://github.com/Sabrjkee/bank-sync-redirect/tree/19.0) | Enterprise source path reviewed; runtime tests pending. |
+| [19.0](https://github.com/Sabrjkee/bank-sync-redirect/tree/19.0) | Installation, upgrade, and three tests passed on `19.0-20261203` with a local Enterprise add-on snapshot. |
 | [20.0](https://github.com/Sabrjkee/bank-sync-redirect/tree/20.0) | Based on the Odoo 20 traceback and source analysis in the upstream issue; runtime tests pending. |
